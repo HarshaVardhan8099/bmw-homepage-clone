@@ -1,0 +1,162 @@
+.content2-video{
+    height: 88.2vh;
+    width: 100%;
+    border: var(--br);
+    display: flex;
+    align-items: center;
+}
+
+.content2-video> video{
+    height: 100%;
+    width: 100%;
+}
+.content2-video .content2-contianer{
+    height: 48%;
+    width: 30%;
+    border: var(--br);
+    color:white;
+    position: absolute;
+    flex-direction: column;
+    display: flex;
+    margin: 15% 0% 0% 5%;
+
+    align-items: flex-start;
+
+}
+.content2-contianer button{
+    height: 60px;
+    width: 50%;
+}
+
+
+
+.luxury-fast{
+    position: relative;
+    color: white;
+    padding-top: 400px;
+}
+.luxury-fast> .luxury-fast-container{
+    height: 200px;
+    width: 30%;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 5%;
+    border: var(--br);
+}
+.luxury-fast .luxury-fast-container-button{
+    height: 80px;
+    width: 100%;
+    border: var(--br);
+
+}
+.luxury-fast-container-button button, .longwheelbase-container button{
+    height: 80%;
+    width: 70%;
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.luxury-fast-container-button button:hover, .longwheelbase-container-button button:hover{
+    border-width: 3px ;
+}
+
+
+
+.long-wheelbase{
+    position: relative;
+}
+.long-wheelbase .longwheelbase-container{
+    height: 500px;
+    width: 40%;
+    position: absolute;
+    border: var(--br);
+    color: white;
+    margin-left: -1050px;
+    margin-top: 50px;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+.longwheelbase-container-button{
+    height: 80px;
+    width: 100%;
+    border: var(--br);
+}.longwheelbase-container-button button{
+    height: 80%;
+    width: 52%;
+}
+
+
+
+
+
+
+
+
+.main-gap{
+    height: 5vh;
+    width: 100%;
+    border: var(--br);
+}
+
+.main-contents{
+    height: 67vh;
+    width: 100%;
+    border: var(--br);
+    background-image: url("./Assets/L_Web_Banner_3000_3000_new_3to1.webp");
+    background-position: center;
+    background-size: cover;
+} .long-wheelbase{background-image: url("./Assets/ix1.webp");}
+
+#offer-container{
+    height: 90vh;
+    width: 100%;
+    border: var(--br);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+#offer-container> .offer-container-banner{
+    height: 85%;
+    width: 50%;
+    border: var(--br);
+    align-self: self-start;
+    margin-top: 0.8%;
+    background-image: url("./Assets/5series-specialoffers_3to2.webp");
+    background-position: center;
+    background-size: cover;
+}
+#offer-container> .offer-container-info{
+    height: 25%;
+    width: 33%;
+    border: var(--br);
+    flex-direction: column;
+}
+.offer-container-info> h1{
+    font-weight: 400;
+    font-size: 42px;
+    align-self: flex-start;
+    color: rgb(0, 0, 0);
+}
+.offer-container-info> p{
+    font-size: 22px;
+    font-weight: 300;
+    color: rgba(0, 0, 0, 0.798);
+}
+.offer-container-info  a{
+    text-decoration: none;
+    font-size: 18px;
+    align-self: flex-start;
+    color: rgba(0, 0, 0, 0.8);
+}.offer-container-info  a:hover{color: rgb(179, 179, 255);}
+.offer-container-info> .offer-container-info-base{
+    height: auto;
+    width: 100%;
+    display: flex;
+    /* align-items: flex-start; */
+    
+}
+
+.offer-container-info> img{}

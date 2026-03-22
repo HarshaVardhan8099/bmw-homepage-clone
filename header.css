@@ -1,0 +1,226 @@
+.header{
+    height: 90vh;
+    width: 100%;
+    border: var(--br);
+    flex-direction: column;
+
+    background-image: url("./Assets/bmw-banner-header.webp");
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+.header> nav{
+    height: 10%;
+    width: 90%;
+    border-bottom: 1px solid white;
+    display: flex;
+    align-items: center;
+    
+
+    position: relative;
+    z-index: 1;
+}
+nav>nav-logo{
+    height: 100%;
+    width: 5%;
+}
+nav> nav-con{
+    height: 100%;
+    width: 95%;
+}
+nav-con> nav-options{
+    height: 100%;
+    width: 30%;
+}
+nav-con> nav-actions{
+    height: 100%;
+    width: 13%;
+}
+
+nav-options> .nav-down-option img{
+    height: 20px;
+    width: 20px;
+    padding-left: 3%;
+}
+
+.nav-down-option{
+    height: 100%;
+    width: auto;
+
+}
+
+.nav-down-option:hover{  
+    border-bottom: 1px solid blue;
+} 
+
+
+.header>hero-section{
+    height: 90%;
+    width: 90%;
+    border: var(--br);
+
+}
+hero-section>.hero-cont{
+    height: 48%;
+    width: 20%;
+    border: var(--br);
+    margin-top: 6.8%;
+
+    flex-direction: column;
+    align-items: start !important;
+    position: relative;
+    z-index: 1;
+}
+.hero-cont> .hero-cont-text{
+    height: 70%;
+    width: 100%;
+    border: var(--br);
+
+    flex-direction: column;
+    align-items: start !important;
+}
+.content1{
+    height: auto;
+    width: 100%;
+    border: var(--br);
+    display: flex;
+    flex-direction: column;
+}
+.content1> .c1-heading{
+    height: 12vh;
+    width: 100%;
+    border: var(--br);
+}
+.content1> .c1-heading > h1{
+    color: rgba(0, 0, 0, 0.928);
+    font-weight: 300;
+    font-size: 48px;
+    text-align: center;
+    padding-top: 65px;
+}
+.content1>.c1-divs{
+    height: 38vh;
+    width: 100%;
+    border: var(--br);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.c1-divs .c1-div-items{
+    height: 80%;
+    width: 18%;
+    border: var(--br);
+    flex-direction: column;
+}
+
+.c1-divs .c1-div-items img{
+    height: 33%;
+    width: 37%;
+    border: var(--br);
+}
+
+.c1-div-items p{
+    height: 15%;
+    width: auto;
+    font-width: 400;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.724);
+    border: var(--br);
+}.c1-div-items button{
+    height: auto;
+    width: auto;
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    border-radius: 6px;
+    padding: 5%;
+    border: 2px solid black;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.c1-div-items button:hover{
+    border: 3px solid black;
+
+}
+
+nav a{
+    font-family: var(--font-stack);
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+}
+nav-actions img{
+    height: 20px;
+    width: 20px;
+}
+
+
+
+
+
+.dropdown{
+    height: 80vh;
+    width: 80vw;
+
+    border: var(--br) white;
+    position: absolute;
+    top: 83px;
+    left: 14%;
+    display: none;
+    /* display: grid; */
+    /* z-index: 1; */
+    background-color: white;
+    justify-content: space-evenly;
+
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+.nav-down-option:hover{
+    .dropdown{
+        display: grid;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Column Headings */
+.column h2 {
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* List Styling */
+.column ul {
+    list-style: none;
+}
+
+.column ul li {
+    margin-bottom: 14px;
+}
+
+.column ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.column ul li a:hover {
+    color: #000;
+}

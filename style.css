@@ -1,0 +1,115 @@
+:root{
+    --font-stack: bmwTypeNextWeb,Arial Fallback,Arial,sans-serif;
+    /* --br: 1px solid; */
+}
+
+@font-face {
+    font-family: "bmwTypeNextWeb";
+    src: url('./Assets/8503adf008ebf781c6342c58254552e4.woff2');
+}
+
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--br);
+}
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: var(--br);
+}
+.flex-evenly{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: var(--br);
+}
+
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: bmwTypeNextWeb,Arial Fallback,Arial,sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+
+    /* position: absolute; */
+    /* z-index: 0; */
+}
+.shadow{
+    position: relative;
+    z-index: 1;
+    height: 0%;
+    width: 100%; 
+    box-shadow: 1px 0px 200px 40px black;
+    border: var(--br);
+}
+
+
+bmw-ls-font{
+    font-family: var(--font-stack);
+    font-size: 15px;
+    font-weight: 300;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+bmw-210-font{
+    font-family: var(--font-stack);
+    font-size: 230px;
+    color: white;
+}
+.button-bmw{
+    height: 15%;
+    width: 77%;
+    background-color: #1c69d4;
+    border: 0px;
+    border-radius: 5px;
+    margin-left: 0.5%;
+}.button-bmw:hover{background-color: #4592ff;}
+bmw-button-font{
+    font-family: var(--font-stack);
+    font-size: 17px;
+    color: white;
+}
+
+bmw-font3{
+    font-size: 28px;
+}
+bmw-font2-uppercase{
+    text-transform: uppercase;
+    font-size: 38px;
+}
+
+
+
+
+
+
+
+.call{
+    height: 60px;
+    width: 60px;
+
+    border-radius: 50%;
+    background-color: white;
+    position: fixed;
+    top: 75%;
+    left: 95%;
+    box-shadow: 0.5px 0.5px 10px 5px rgba(0, 0, 0, 0.245);
+    z-index: 2;
+    background-image: url(./Assets/telephone.png);
+    background-repeat: no-repeat;
+    background-position: center;
+  
+}.call:hover{transform: scale(1.04);}
